@@ -1,3 +1,5 @@
+[中文文档](README.md) | [English Version](README_EN.md)
+
 # 深海回响 (Echo of the Deep Sea)
 
 一个基于Three.js的交互式3D深海体验应用，灵感来源于歌词"本来模糊的脸 竟然渐渐清晰"和"如果大海能够带走我的哀愁"。

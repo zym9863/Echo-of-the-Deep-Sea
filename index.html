@@ -1,13 +1,42 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + TS</title>
+    <title>深海回响 - Echo of the Deep Sea</title>
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <canvas id="three-canvas"></canvas>
+      <div id="ui-overlay">
+        <div id="memory-recall-ui" class="ui-panel">
+          <h2>交互式记忆回溯</h2>
+          <p>轻抚屏幕，让模糊的记忆渐渐清晰...</p>
+        </div>
+        <div id="drift-bottle-ui" class="ui-panel">
+          <h2>情绪漂流瓶</h2>
+          <textarea id="emotion-input" placeholder="写下你的哀愁或往事..."></textarea>
+          <button id="create-bottle-btn">创建漂流瓶</button>
+          <button id="throw-bottle-btn" disabled>投入大海</button>
+        </div>
+        <div id="help-ui" class="ui-panel help-panel">
+          <h2>使用说明</h2>
+          <div class="help-content">
+            <p><strong>交互式记忆回溯：</strong></p>
+            <p>• 将鼠标移动到模糊的人影附近</p>
+            <p>• 点击人影区域加速清晰化过程</p>
+            <p>• 体验"本来模糊的脸 竟然渐渐清晰"</p>
+            <br>
+            <p><strong>情绪漂流瓶：</strong></p>
+            <p>• 在文本框中写下你的哀愁</p>
+            <p>• 创建漂流瓶并投入大海</p>
+            <p>• 看着它带走你的忧伤</p>
+          </div>
+          <button id="toggle-help-btn">收起说明</button>
+        </div>
+      </div>
+    </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
